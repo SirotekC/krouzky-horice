@@ -172,3 +172,12 @@ _(doplní se v úkolu 8)_
 - **Florbal:** posunuté časy tréninků podle náborové stránky: páteční U7, U8, dívky, chlapci 2010–2012 a junioři, pondělní žáci (16:15–17:30), ženy (úterý 19:30–20:45); muži pátek 19:30–21:00 podle /treninky. Rozpor trvá: /treninky vede U13 (po 17:30, út 15:30, čt 15:30) a U17 (pátek 18:15–19:30) s jinými časy než náborová stránka, která U13 a U17 zvlášť neuvádí. Ponechána náborová stránka.
 - **Junák, KLUHO, Magic English:** změnily se jen aktuality a texty o organizaci, údaje o kroužcích platí. KLUHO na úvodní stránce nově zmiňuje Hobby ligu (soutěž amatérských hokejových týmů), nezařazeno.
 - **Knihovna:** web knihovna.horice.org má nově ochranu proti automatickému přístupu (podstránky se zobrazí až po kliknutí na odkaz, ze serverů GitHubu chyba sítě). Přidáno do `nekontrolovat`, VU3V se tento den neověřovala.
+
+## Poznámky ze sběru (2026-12-07) – kontrola zdrojů (#13–#17)
+
+- **DDM:** obsazenost u 12 kroužků podle webu k 7. 12. 2026. Francouzština pokročilí se přesunula na středu 17:15–18:15 (dříve 16:45–17:45). U ostatních změněných stránek kroužků se údaje, které na webu ukazujeme, nezměnily.
+- **Florbal muži:** /treninky nově uvádí u B týmu i pondělí 18:45–19:15 v městské hale. Trénink trvá jen 30 minut, což je neobvyklé (možná překlep), ale převzato podle webu. Dětské skupiny jsou dál podle náborové stránky, která se nezměnila. Rozpor U13 a U17 trvá (viz 2026-11-19).
+- **KLUHO:** na úvodní stránce se změnily jen texty o spolku a partnerech, hokejová přípravka beze změny. Rozjezd sezóny ve Dvoře Králové (říjen–listopad 2026) skončil, záznam přesunut do `vyrazeno.json`.
+- **Fotbal dorost:** u U17 se změnila jen soupiska, tréninky U17 i U19 platí.
+- **Curling Jičín** (vyřazený, monitoring ho dál sleduje): nová pozvánka na členskou schůzi, páteční trénink dětí 15:00–16:30 platí.
+- **Nefunkční odkazy z běhu 2026-12-04** (checkershappiness.cz, obhorice.cz, zusmelodie.cz/o-skole.php): chyba sítě jen v jednom běhu, z běžného připojení fungují a předchozí běhy je načetly. Nepřidáno do `nekontrolovat`, další běh je ověří znovu.

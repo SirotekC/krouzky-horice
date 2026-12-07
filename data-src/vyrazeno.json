@@ -128,6 +128,56 @@
       "skolni_rok": "2025/2026",
       "zdroj_url": "https://rckonvicka.cz/tvorilek/",
       "overeno": "2026-10-19"
+    },
+    {
+      "id": "kluho-rozjezd-dvur-kralove",
+      "vyrazeni": {
+        "existuje": false,
+        "datum": "2026-12-07",
+        "duvod": "Program skončil (8 nedělních bloků v říjnu a listopadu 2026)."
+      },
+      "organizace_id": "kluho",
+      "nazev": "Rozjezd sezóny – hokej a bruslení ve Dvoře Králové",
+      "kategorie": [
+        "sport-ostatni"
+      ],
+      "popis": "Nedělní bloky na zimním stadionu ve Dvoře Králové pro děti z Hořic před zahájením hořické přípravky: hokejová přípravka (25 dětí) nebo veřejné bruslení s trenéry (30 dětí). Doprava je individuální.",
+      "klicova_slova": [
+        "hokej",
+        "brusle",
+        "bruslení"
+      ],
+      "vek_od": 6,
+      "vek_do": 12,
+      "misto": {
+        "nazev": "Zimní stadion Dvůr Králové nad Labem",
+        "adresa": "Dvůr Králové nad Labem",
+        "gps": null
+      },
+      "terminy": {
+        "text": "Neděle odpoledne, 8 bloků v říjnu a listopadu 2026. Přesný čas upřesní organizátor.",
+        "obdobi": "Říjen – listopad 2026",
+        "poznamka": "Na hokejovou přípravku je povinná hokejová výstroj, na bruslení helma a rukavice.",
+        "dny": [
+          "ne"
+        ]
+      },
+      "cena": {
+        "text": "50 Kč za lekci, platí se QR kódem na místě",
+        "castka_kc": 50,
+        "obdobi": "lekce"
+      },
+      "prihlaska": {
+        "zpusob": "E-mailem Sportovnímu zařízení města Hořice (adresa je v průvodci na webu spolku): jméno a rok narození dítěte, kontakt na rodiče a zvolený program.",
+        "od": "2026-09-01",
+        "do": null,
+        "prubezne": true,
+        "odkaz": "https://www.sporthorice.cz/bruslarska-skola-skolicka/",
+        "poznamka": "Web spolku uvádí přihlášky průběžně od 1. 9. 2026, web Sportovního zařízení jen od 1. do 14. 9. Volná místa ověřte na info@sporthorice.cz."
+      },
+      "skolni_rok": "2026/2027",
+      "zdroj_url": "https://www.kluho.cz/hokejovapripravka",
+      "overeno": "2026-10-19"
     }
   ]
 }

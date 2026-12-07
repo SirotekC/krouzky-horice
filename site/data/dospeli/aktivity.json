@@ -48,14 +48,14 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1002-fit-dance-s-nikcou",
-      "poznamka": "Obsazenost podle webu DDM k 30. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 2
+        "volna_mista": 4
       }
     },
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1002-fit-dance-s-nikcou",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-07"
   },
   {
     "id": "ddm-horice-h-i-i-t",
@@ -105,14 +105,14 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1003-h-i-i-t",
-      "poznamka": "Obsazenost podle webu DDM k 30. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 1
+        "volna_mista": 2
       }
     },
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1003-h-i-i-t",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-07"
   },
   {
     "id": "ddm-horice-h-i-i-t-1",
@@ -250,7 +250,7 @@
           "skupina": null,
           "den": "st",
           "casy": [
-            "16:45–17:45"
+            "17:15–18:15"
           ],
           "misto": null
         }
@@ -273,14 +273,14 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1008-francouzstina-pokrocili",
-      "poznamka": "Obsazenost podle webu DDM k 30. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
         "volna_mista": 2
       }
     },
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1008-francouzstina-pokrocili",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-07"
   },
   {
     "id": "ddm-horice-cviceni-s-ditou-pilates-tabata-kondicka",
@@ -444,14 +444,13 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1057-cviceni-s-ivou-zdravy-pohyb",
-      "poznamka": "Obsazenost podle webu DDM k 13. 11. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
       "kapacita": {
-        "stav": "posledni",
-        "volna_mista": 1
+        "stav": "nahradnici"
       }
     },
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1057-cviceni-s-ivou-zdravy-pohyb",
-    "overeno": "2026-11-13"
+    "overeno": "2026-12-07"
   },
   {
     "id": "ddm-horice-anglictina-na-cesty",
@@ -1739,25 +1738,34 @@
           "misto": "SH Gymnázia"
         },
         {
-          "skupina": "Muži B",
-          "den": "st",
-          "casy": [
-            "19:45–21:15"
-          ],
-          "misto": "Městská hala Erbenova"
-        },
-        {
           "skupina": "Muži",
           "den": "pa",
           "casy": [
             "19:30–21:00"
           ],
           "misto": "SH Gymnázia"
+        },
+        {
+          "skupina": "Muži B",
+          "den": "po",
+          "casy": [
+            "18:45–19:15"
+          ],
+          "misto": "Městská hala Erbenova"
+        },
+        {
+          "skupina": "Muži B",
+          "den": "st",
+          "casy": [
+            "19:45–21:15"
+          ],
+          "misto": "Městská hala Erbenova"
         }
       ],
       "obdobi": null,
       "poznamka": "Náborová stránka klubu uvádí pro nové hráče středeční trénink v městské hale Erbenova.",
       "dny": [
+        "po",
         "ut",
         "st",
         "pa"
@@ -1774,7 +1782,7 @@
       "poznamka": null
     },
     "zdroj_url": "https://www.florbalhorice.cz/treninky",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-07"
   },
   {
     "id": "florbal-horice-zeny",
