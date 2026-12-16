@@ -178,6 +178,68 @@
       "skolni_rok": "2026/2027",
       "zdroj_url": "https://www.kluho.cz/hokejovapripravka",
       "overeno": "2026-10-19"
+    },
+    {
+      "id": "ddm-horice-gymnastika-pro-roztleskavacky-kadetky",
+      "vyrazeni": {
+        "existuje": false,
+        "datum": "2026-12-16",
+        "duvod": "DDM kroužek zrušil: zmizel z přehledu kroužků a jeho stránka přesměruje na úvodní stránku webu DDM."
+      },
+      "organizace_id": "ddm-horice",
+      "nazev": "Gymnastika pro roztleskávačky kadetky",
+      "kategorie": [
+        "sport-ostatni"
+      ],
+      "popis": "Gymnastická průprava jen pro děti, které chodí do kroužku roztleskávaček.",
+      "klicova_slova": [
+        "gymnastika",
+        "roztleskávačky",
+        "akrobacie"
+      ],
+      "pohlavi": null,
+      "vek_od": 7,
+      "vek_do": 11,
+      "misto": {
+        "nazev": "Sokolovna pod Sportovním areálem",
+        "adresa": null
+      },
+      "terminy": {
+        "rozvrh": [
+          {
+            "skupina": null,
+            "den": "ut",
+            "casy": [
+              "15:00–16:00"
+            ],
+            "misto": null
+          }
+        ],
+        "obdobi": "21. 9. 2026 – 31. 5. 2027",
+        "poznamka": null,
+        "dny": [
+          "ut"
+        ]
+      },
+      "cena": {
+        "text": "Zdarma",
+        "castka_kc": 0,
+        "obdobi": "zdarma"
+      },
+      "prihlaska": {
+        "zpusob": "Online přihláška přes systém iDDM.",
+        "od": "2026-08-26",
+        "do": null,
+        "prubezne": false,
+        "odkaz": "https://www.ddmhorice.cz/krouzky/1026-gymnastika-pro-roztleskavacky-kadetky",
+        "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+        "kapacita": {
+          "stav": "volno"
+        }
+      },
+      "skolni_rok": "2026/2027",
+      "zdroj_url": "https://www.ddmhorice.cz/krouzky/1026-gymnastika-pro-roztleskavacky-kadetky",
+      "overeno": "2026-10-19"
     }
   ]
 }

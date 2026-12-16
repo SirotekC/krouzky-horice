@@ -6,7 +6,7 @@ import { parse } from 'node-html-parser';
 import { normalizujUrl } from './seznam-url.mjs';
 
 /** Zvýšit při jakékoli změně algoritmu čištění (zneplatní uložené otisky). */
-export const VERZE_CISTENI = 1;
+export const VERZE_CISTENI = 2;
 
 const ODSTRANIT_BEZ_FORM = 'script, style, noscript, nav, header, footer';
 const ODSTRANIT = `${ODSTRANIT_BEZ_FORM}, form`;
@@ -48,11 +48,13 @@ export function dekoduj(telo, contentType) {
 
 /**
  * Projde uzel a vrátí text; blokové prvky zakončí novým řádkem, buňky spojí mezerou.
+ * Zalomení řádků ve zdrojovém HTML je jen bílý znak (jinak by se buňky jednoho řádku tabulky
+ * rozpadly na samostatné řádky a `odstranitRadky` by odstranilo jen popisek bez hodnoty).
  * @param {import('node-html-parser').Node} uzel
  * @returns {string}
  */
 function textUzlu(uzel) {
-  if (uzel.nodeType === 3) return uzel.text; // dekódované entity (&nbsp;, &amp;, &aacute;)
+  if (uzel.nodeType === 3) return uzel.text.replace(/\s+/g, ' '); // dekódované entity (&nbsp;, &amp;, &aacute;)
   if (uzel.nodeType !== 1) return '';
   const znacka = (uzel.tagName ?? '').toLowerCase();
   const vnitrek = uzel.childNodes.map(textUzlu).join('');

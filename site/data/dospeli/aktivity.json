@@ -673,14 +673,13 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/979-keramika-pro-dospele",
-      "poznamka": "Obsazenost podle webu DDM k 30. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
-        "stav": "posledni",
-        "volna_mista": 4
+        "stav": "volno"
       }
     },
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/979-keramika-pro-dospele",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-scrapbooking-pro-dospele",
@@ -2032,7 +2031,7 @@
       "poznamka": "Zápisy na školní rok 2026/2027 podle webu probíhají. Dny a časy skupin web neuvádí."
     },
     "zdroj_url": "https://magicenglish.cz/hledate-anglictinu-v-horicich/",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "horolezci-horice-lezecka-stena",

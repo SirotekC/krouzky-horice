@@ -181,3 +181,11 @@ _(doplní se v úkolu 8)_
 - **Fotbal dorost:** u U17 se změnila jen soupiska, tréninky U17 i U19 platí.
 - **Curling Jičín** (vyřazený, monitoring ho dál sleduje): nová pozvánka na členskou schůzi, páteční trénink dětí 15:00–16:30 platí.
 - **Nefunkční odkazy z běhu 2026-12-04** (checkershappiness.cz, obhorice.cz, zusmelodie.cz/o-skole.php): chyba sítě jen v jednom běhu, z běžného připojení fungují a předchozí běhy je načetly. Nepřidáno do `nekontrolovat`, další běh je ověří znovu.
+
+## Poznámky ze sběru (2026-12-16) – kontrola zdrojů (#18–#21)
+
+- **DDM:** obsazenost u 12 kroužků podle webu k 16. 12. 2026. Šachy (začátečníci i pokročilí) mají nově věk 6–90 let (dříve 6–15). Kroužek je tím otevřený i dospělým, proto `vek_do` = `null` a `i_pro_dospele: true` (jako kytara 7–65 let). Gymnastika pro roztleskávačky kadetky zmizela z přehledu kroužků a její stránka přesměruje na úvodní stránku DDM, záznam přesunut do `vyrazeno.json`. U ostatních změněných stránek kroužků se údaje, které na webu ukazujeme, nezměnily.
+- **Orientační běh:** kalendář akcí (Google tabulka, list KALENDÁŘ) je nově na rok 2027 a kalendář 2026 v něm už není. V lednu 2027 uvádí tréninky v tělocvičně (úterý 5., 12., 19. a 26. 1.) a 15. 1. zimní soustředění. Období v tělocvičně proto 3. 11. 2026 – 26. 1. 2027, terénní období 2026 (8. 9. – 20. 10.) odstraněno, protože už proběhlo. Časy tréninků kalendář dál neuvádí.
+- **Plavecké kroužky:** údaje o kroužcích (věk, časy, pololetí, cena, přihlášky od 4. 1. 2027) beze změny. Stránka uvádí jarní prázdniny okresu Jičín 8.–14. 2. 2027, kdy lekce odpadají.
+- **Junák, KLUHO, Magic English:** změnily se jen aktuality, kalendář akcí a texty o organizaci, údaje o kroužcích platí. Ceník Magic English 2026/2027 beze změny.
+- **Monitoring:** změny obsazenosti DDM se v issue hlásily navíc jako „změna zdroje“. Řádek „Volná místa“ se z otisku neodstraňoval, protože buňky tabulky jsou ve zdrojovém HTML na samostatných řádcích. Opraveno v `scripts/monitor/cisteni.mjs` (verze čištění 2). První běh po opravě všechny otisky tiše přepočítá.

@@ -24,6 +24,28 @@ test('detail DDM: změna volných míst nemění otisk', () => {
   assert.ok(a.includes('Termín ÚT 16:00-17:00'));
 });
 
+test('detail DDM: buňky na samostatných řádcích zdrojového HTML (jako na webu DDM), volná místa nemění otisk', () => {
+  const zalomeny = (mista) => `<body><div id="krouzky_detail"><table>
+        <tr class="radek">
+            <td class="color_02 bold">Dny konání</td>
+            <td>ST 16:00-17:00</td>
+          </tr>
+                          <tr class="radek">
+            <td class="color_02 bold">Volná místa</td>
+            <td><span class="bold" style="color: green;">${mista}</span></td>
+          </tr>
+</table></div></body>`;
+  const a = htmlNaText(zalomeny('Volno'), PRAVIDLA);
+  const b = htmlNaText(zalomeny('Poslední 2 místa'), PRAVIDLA);
+  assert.equal(a, 'Dny konání ST 16:00-17:00');
+  assert.equal(otisk(a), otisk(b));
+});
+
+test('zalomení řádku uvnitř textu odstavce není nový řádek', () => {
+  assert.equal(htmlNaText('<body><p>Trénink každé\n   úterý</p><p>Druhý</p></body>'), 'Trénink každé úterý\nDruhý');
+  assert.equal(htmlNaText('<body><p>Řádek<br>další</p></body>'), 'Řádek\ndalší');
+});
+
 test('detail DDM: změna času mění otisk', () => {
   const a = htmlNaText(detailDdm({ cas: 'ÚT 16:00-17:00' }), PRAVIDLA);
   const b = htmlNaText(detailDdm({ cas: 'ÚT 16:30-17:30' }), PRAVIDLA);

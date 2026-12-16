@@ -105,15 +105,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1001-mladi-umelci",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 1
+        "volna_mista": 2
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1001-mladi-umelci",
-    "overeno": "2026-10-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-juniorky-phoenix-mazoretky-roztleskavacky",
@@ -352,15 +352,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1009-loutkove-divadlo-zvonecek-pokrocili",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 3
+        "volna_mista": 2
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1009-loutkove-divadlo-zvonecek-pokrocili",
-    "overeno": "2026-10-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-pohybova-skolicka-pro-deti-od-4-7-let",
@@ -410,15 +410,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1010-pohybova-skolicka-pro-deti-od-4-7-let",
-      "poznamka": "Obsazenost podle webu DDM k 4. 11. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 2
+        "volna_mista": 3
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1010-pohybova-skolicka-pro-deti-od-4-7-let",
-    "overeno": "2026-11-04"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-sijeme-hackujeme-vysivame",
@@ -468,15 +468,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1011-sijeme-hackujeme-vysivame",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 1
+        "volna_mista": 2
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1011-sijeme-hackujeme-vysivame",
-    "overeno": "2026-10-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-mlada-modni-navrhar-ka",
@@ -583,15 +583,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1013-kreativky",
-      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 1
+        "volna_mista": 2
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1013-kreativky",
-    "overeno": "2026-12-07"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-prirodovedny-krouzek",
@@ -641,15 +641,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1014-prirodovedny-krouzek",
-      "poznamka": "Obsazenost podle webu DDM k 13. 11. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 3
+        "volna_mista": 4
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1014-prirodovedny-krouzek",
-    "overeno": "2026-11-13"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-lego-stavitel",
@@ -985,15 +985,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1020-hratky-s-batolatky",
-      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 1
+        "volna_mista": 2
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1020-hratky-s-batolatky",
-    "overeno": "2026-12-07"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-tanecky-pro-berusky",
@@ -1051,63 +1051,6 @@
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1023-tanecky-pro-berusky",
     "overeno": "2026-12-07"
-  },
-  {
-    "id": "ddm-horice-gymnastika-pro-roztleskavacky-kadetky",
-    "organizace_id": "ddm-horice",
-    "nazev": "Gymnastika pro roztleskávačky kadetky",
-    "kategorie": [
-      "sport-ostatni"
-    ],
-    "popis": "Gymnastická průprava jen pro děti, které chodí do kroužku roztleskávaček.",
-    "klicova_slova": [
-      "gymnastika",
-      "roztleskávačky",
-      "akrobacie"
-    ],
-    "pohlavi": null,
-    "vek_od": 7,
-    "vek_do": 11,
-    "misto": {
-      "nazev": "Sokolovna pod Sportovním areálem",
-      "adresa": null
-    },
-    "terminy": {
-      "rozvrh": [
-        {
-          "skupina": null,
-          "den": "ut",
-          "casy": [
-            "15:00–16:00"
-          ],
-          "misto": null
-        }
-      ],
-      "obdobi": "21. 9. 2026 – 31. 5. 2027",
-      "poznamka": null,
-      "dny": [
-        "ut"
-      ]
-    },
-    "cena": {
-      "text": "Zdarma",
-      "castka_kc": 0,
-      "obdobi": "zdarma"
-    },
-    "prihlaska": {
-      "zpusob": "Online přihláška přes systém iDDM.",
-      "od": "2026-08-26",
-      "do": null,
-      "prubezne": false,
-      "odkaz": "https://www.ddmhorice.cz/krouzky/1026-gymnastika-pro-roztleskavacky-kadetky",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
-      "kapacita": {
-        "stav": "volno"
-      }
-    },
-    "skolni_rok": "2026/2027",
-    "zdroj_url": "https://www.ddmhorice.cz/krouzky/1026-gymnastika-pro-roztleskavacky-kadetky",
-    "overeno": "2026-10-19"
   },
   {
     "id": "ddm-horice-keramika-kreativni-tvoreni",
@@ -1501,15 +1444,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1035-parkour-zacatecnici",
-      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 1
+        "volna_mista": 3
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1035-parkour-zacatecnici",
-    "overeno": "2026-12-07"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-parkour-pokrocili",
@@ -1640,7 +1583,7 @@
     ],
     "pohlavi": null,
     "vek_od": 6,
-    "vek_do": 15,
+    "vek_do": null,
     "misto": {
       "nazev": "DDM Hořice",
       "adresa": "Žižkova 611, Hořice"
@@ -1668,19 +1611,21 @@
       "obdobi": "pololeti"
     },
     "prihlaska": {
+      "typ": "prihlaska",
       "zpusob": "Online přihláška přes systém iDDM.",
       "od": "2026-08-26",
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1048-sachy-pokrocili",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "volno"
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1048-sachy-pokrocili",
-    "overeno": "2026-10-19"
+    "overeno": "2026-12-16",
+    "i_pro_dospele": true
   },
   {
     "id": "ddm-horice-3d-tisk",
@@ -1730,14 +1675,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1049-3d-tisk",
-      "poznamka": "Obsazenost podle webu DDM k 19. 11. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
-        "stav": "nahradnici"
+        "stav": "posledni",
+        "volna_mista": 1
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1049-3d-tisk",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-anglictina-pro-5-8-tridu",
@@ -2654,14 +2600,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/975-hra-na-kytaru-zac",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
-        "stav": "nahradnici"
+        "stav": "posledni",
+        "volna_mista": 1
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/975-hra-na-kytaru-zac",
-    "overeno": "2026-10-19",
+    "overeno": "2026-12-16",
     "i_pro_dospele": true
   },
   {
@@ -2951,14 +2898,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/982-zajmova-gymnastika",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
-        "stav": "nahradnici"
+        "stav": "posledni",
+        "volna_mista": 1
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/982-zajmova-gymnastika",
-    "overeno": "2026-10-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "ddm-horice-judo-pokrocili",
@@ -3041,7 +2989,7 @@
     ],
     "pohlavi": null,
     "vek_od": 6,
-    "vek_do": 15,
+    "vek_do": null,
     "misto": {
       "nazev": "DDM Hořice",
       "adresa": "Žižkova 611, Hořice"
@@ -3069,19 +3017,21 @@
       "obdobi": "pololeti"
     },
     "prihlaska": {
+      "typ": "prihlaska",
       "zpusob": "Online přihláška přes systém iDDM.",
       "od": "2026-08-26",
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/984-sachy-zacatecnici",
-      "poznamka": "Obsazenost podle webu DDM k 27. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
       "kapacita": {
         "stav": "volno"
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/984-sachy-zacatecnici",
-    "overeno": "2026-10-19"
+    "overeno": "2026-12-16",
+    "i_pro_dospele": true
   },
   {
     "id": "ddm-horice-mazoretky-phoenix-little-kadetky-2019-2022",
@@ -3768,7 +3718,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.sporthorice.cz/plavecke-krouzky/",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "plavani-sporthorice-rybicky",
@@ -3827,7 +3777,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.sporthorice.cz/plavecke-krouzky/",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "plavani-sporthorice-plavacci",
@@ -3886,7 +3836,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.sporthorice.cz/plavecke-krouzky/",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "plavani-sporthorice-stiky",
@@ -3944,7 +3894,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.sporthorice.cz/plavecke-krouzky/",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "plavani-sporthorice-delfini",
@@ -4004,7 +3954,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.sporthorice.cz/plavecke-krouzky/",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "plavani-sporthorice-rodice-s-detmi",
@@ -4071,7 +4021,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.sporthorice.cz/plavecke-krouzky/",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "plavani-sporthorice-rejnok",
@@ -5266,7 +5216,7 @@
     },
     "skolni_rok": null,
     "zdroj_url": "https://www.junakhorice.cz",
-    "overeno": "2026-11-19"
+    "overeno": "2026-12-16"
   },
   {
     "id": "junak-horice-3-oddil-skautu",
@@ -6074,15 +6024,11 @@
       ],
       "obdobi": [
         {
-          "nazev": "V terénu",
-          "termin": "8. 9. – 20. 10. 2026"
-        },
-        {
           "nazev": "V tělocvičně",
-          "termin": "3. 11. – 22. 12. 2026"
+          "termin": "3. 11. 2026 – 26. 1. 2027"
         }
       ],
-      "poznamka": "Časy nejsou v kalendáři 2026 uvedeny, podle starších zpráv oddílu začínal trénink v 16:30. Některá úterý odpadají kvůli závodům, přehled je v kalendáři akcí na webu oddílu.",
+      "poznamka": "Časy nejsou v kalendáři oddílu uvedeny, podle starších zpráv oddílu začínal trénink v 16:30. Kalendář na rok 2027 zatím uvádí jen lednové tréninky. Některá úterý odpadají kvůli závodům nebo soustředění, přehled je v kalendáři akcí na webu oddílu.",
       "dny": [
         "ut"
       ]
@@ -6098,7 +6044,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://docs.google.com/spreadsheets/d/1R5rPIGzDAx5YkVAJbRv8rjcMbznY3T7wQILq7dpYX_s/edit#gid=0",
-    "overeno": "2026-11-02"
+    "overeno": "2026-12-16"
   },
   {
     "id": "kct-horice-turistacek-krouzek",
