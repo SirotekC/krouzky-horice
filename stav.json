@@ -1,7 +1,7 @@
 {
   "verze": 1,
   "posledniBeh": "2026-12-16",
-  "zapatiDatum": "2026-12-07",
+  "zapatiDatum": "2026-12-16",
   "url": {
     "https://checkershappiness.cz": {
       "druh": "obsah",
@@ -109,17 +109,14 @@
     },
     "https://docs.google.com/spreadsheets/d/1R5rPIGzDAx5YkVAJbRv8rjcMbznY3T7wQILq7dpYX_s/edit": {
       "druh": "obsah",
-      "otiskPotvrzeny": "dbfd2b53d7f4dff3715e43e2191fbc8f664fa2852b532df32c064d547a819911",
+      "otiskPotvrzeny": "775e9b4d4f59ccc3838fa3e9aa76349a0b9e3f30301eb145785fd711df57166d",
       "otiskPosledni": "775e9b4d4f59ccc3838fa3e9aa76349a0b9e3f30301eb145785fd711df57166d",
       "verzePravidel": "798e1fee104b349b1678455f8eb1910c84264f6db94865f9f07c98f01e6ed3ba",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-07",
-      "zmena": {
-        "od": "2026-12-10",
-        "otisk": "775e9b4d4f59ccc3838fa3e9aa76349a0b9e3f30301eb145785fd711df57166d"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null
     },
@@ -170,7 +167,7 @@
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": null,
+      "posledniOk": "2026-12-16",
       "zmena": null,
       "chyba": null,
       "presmerovani": null
@@ -190,33 +187,27 @@
     },
     "https://magicenglish.cz/hledate-anglictinu-v-horicich/": {
       "druh": "obsah",
-      "otiskPotvrzeny": "e4139ac24dde44d33e99abadbd9c0c3bd0b18ade713eb995fdff4b8385ef50a8",
+      "otiskPotvrzeny": "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87",
       "otiskPosledni": "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87",
       "verzePravidel": "798e1fee104b349b1678455f8eb1910c84264f6db94865f9f07c98f01e6ed3ba",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-07",
-      "zmena": {
-        "od": "2026-12-10",
-        "otisk": "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null
     },
     "https://magicenglish.cz/pobocky/": {
       "druh": "obsah",
-      "otiskPotvrzeny": "d8476784027838099514597bfedf9d016929edcb8b76b503292f7be496e5b52a",
+      "otiskPotvrzeny": "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87",
       "otiskPosledni": "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87",
       "verzePravidel": "798e1fee104b349b1678455f8eb1910c84264f6db94865f9f07c98f01e6ed3ba",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
       "posledniOk": "2026-12-07",
-      "zmena": {
-        "od": "2026-12-10",
-        "otisk": "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87"
-      },
+      "zmena": null,
       "chyba": {
         "druh": "sit",
         "status": null,
@@ -575,13 +566,13 @@
     },
     "https://www.ddmhorice.cz/krouzky": {
       "druh": "prehled",
-      "otiskPotvrzeny": "5dc6018294fc9a0bf82793fd5a54deec6f52cd211501ee7976669df61d834279",
+      "otiskPotvrzeny": "9d6effc249b81518abae2678dc86f624b09ae5abc242466dee5fac1198e69850",
       "otiskPosledni": "9d6effc249b81518abae2678dc86f624b09ae5abc242466dee5fac1198e69850",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
+      "posledniOk": "2026-12-16",
       "zmena": null,
       "chyba": null,
       "presmerovani": null,
@@ -609,7 +600,6 @@
         "https://www.ddmhorice.cz/krouzky/1020-hratky-s-batolatky",
         "https://www.ddmhorice.cz/krouzky/1023-tanecky-pro-berusky",
         "https://www.ddmhorice.cz/krouzky/1024-cviceni-s-ditou-pilates-tabata-kondicka",
-        "https://www.ddmhorice.cz/krouzky/1026-gymnastika-pro-roztleskavacky-kadetky",
         "https://www.ddmhorice.cz/krouzky/1029-keramika-kreativni-tvoreni",
         "https://www.ddmhorice.cz/krouzky/1030-motoristicky-krouzek-teorie-simulator",
         "https://www.ddmhorice.cz/krouzky/1031-formace-kadetek",
@@ -769,24 +759,21 @@
     },
     "https://www.ddmhorice.cz/krouzky/1001-mladi-umelci": {
       "druh": "obsah",
-      "otiskPotvrzeny": "f2014f6eeb571f213e264046152364732c6e21c2a6038a292930b7704b834d43",
+      "otiskPotvrzeny": "a15ef998c0bfc0fb94483d72601a2dece610b160f24c3b77d4ac3a999d4e9ebf",
       "otiskPosledni": "a15ef998c0bfc0fb94483d72601a2dece610b160f24c3b77d4ac3a999d4e9ebf",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "a15ef998c0bfc0fb94483d72601a2dece610b160f24c3b77d4ac3a999d4e9ebf"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 2
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":2},\"rozdily\":[{\"id\":\"ddm-horice-mladi-umelci\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":1}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1002-fit-dance-s-nikcou": {
       "druh": "obsah",
@@ -912,66 +899,57 @@
     },
     "https://www.ddmhorice.cz/krouzky/1009-loutkove-divadlo-zvonecek-pokrocili": {
       "druh": "obsah",
-      "otiskPotvrzeny": "a7829259daa253cd66b4db4acfa0b1c3300586b75b8d4a5190a1be84a3f963ba",
+      "otiskPotvrzeny": "0e3648345f785676f1d623832c3836bb62ed75f5759b94a4f316b8de124dacfe",
       "otiskPosledni": "0e3648345f785676f1d623832c3836bb62ed75f5759b94a4f316b8de124dacfe",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-07",
-      "zmena": {
-        "od": "2026-12-10",
-        "otisk": "0e3648345f785676f1d623832c3836bb62ed75f5759b94a4f316b8de124dacfe"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 2
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":2},\"rozdily\":[{\"id\":\"ddm-horice-loutkove-divadlo-zvonecek-pokrocili\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":3}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1010-pohybova-skolicka-pro-deti-od-4-7-let": {
       "druh": "obsah",
-      "otiskPotvrzeny": "03e6cd4a28e4fc3ed458c2d1516f2682c80814b9c0c0ca87dee1eb739ff4c092",
+      "otiskPotvrzeny": "7f5a8916f107e6aa310e15f2e040b3e1c8c12b4b6ab5a8dd3dc276c2a5e5bd6d",
       "otiskPosledni": "7f5a8916f107e6aa310e15f2e040b3e1c8c12b4b6ab5a8dd3dc276c2a5e5bd6d",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-10",
-      "zmena": {
-        "od": "2026-12-13",
-        "otisk": "7f5a8916f107e6aa310e15f2e040b3e1c8c12b4b6ab5a8dd3dc276c2a5e5bd6d"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 3
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":3},\"rozdily\":[{\"id\":\"ddm-horice-pohybova-skolicka-pro-deti-od-4-7-let\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":2}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1011-sijeme-hackujeme-vysivame": {
       "druh": "obsah",
-      "otiskPotvrzeny": "cba4173a778a8c6b5da3604e1324509cacf8314b9dd27c12b71500e9de22b886",
+      "otiskPotvrzeny": "643e4fa0007a588628b98c696c7668984e1616724953779dcffdb97621ba1e61",
       "otiskPosledni": "643e4fa0007a588628b98c696c7668984e1616724953779dcffdb97621ba1e61",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "643e4fa0007a588628b98c696c7668984e1616724953779dcffdb97621ba1e61"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 2
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":2},\"rozdily\":[{\"id\":\"ddm-horice-sijeme-hackujeme-vysivame\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":1}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1012-mlada-modni-navrhar-ka": {
       "druh": "obsah",
@@ -992,45 +970,39 @@
     },
     "https://www.ddmhorice.cz/krouzky/1013-kreativky": {
       "druh": "obsah",
-      "otiskPotvrzeny": "7fc0c838719924bd70159d097444b6dfb0dac19758dace8dacc65bea44259bfa",
+      "otiskPotvrzeny": "f034034e8c72a69ee407486aeec49997262cf2758697f01448a8f9655197d7da",
       "otiskPosledni": "f034034e8c72a69ee407486aeec49997262cf2758697f01448a8f9655197d7da",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "f034034e8c72a69ee407486aeec49997262cf2758697f01448a8f9655197d7da"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 2
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":2},\"rozdily\":[{\"id\":\"ddm-horice-kreativky\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":1}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1014-prirodovedny-krouzek": {
       "druh": "obsah",
-      "otiskPotvrzeny": "d5d62fdd8826ff0b65cc20d4f2211c3d4b0a738d13549f14323d804c77fb125d",
+      "otiskPotvrzeny": "102b2f06bf527889db92d2368ee8c69a033bbee7a7ba3250949d12ce0afbf73c",
       "otiskPosledni": "102b2f06bf527889db92d2368ee8c69a033bbee7a7ba3250949d12ce0afbf73c",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "102b2f06bf527889db92d2368ee8c69a033bbee7a7ba3250949d12ce0afbf73c"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 4
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":4},\"rozdily\":[{\"id\":\"ddm-horice-prirodovedny-krouzek\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":3}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1015-lego-stavitel": {
       "druh": "obsah",
@@ -1120,24 +1092,21 @@
     },
     "https://www.ddmhorice.cz/krouzky/1020-hratky-s-batolatky": {
       "druh": "obsah",
-      "otiskPotvrzeny": "ed54cbb73625663479bc32a430023c4dd8bdebd3bbc1f9c5d60a01c18953ffa7",
+      "otiskPotvrzeny": "bf202272fd37fa0ec8450bcf0a5d03f0a94db40b7a6525b22e88640377386175",
       "otiskPosledni": "bf202272fd37fa0ec8450bcf0a5d03f0a94db40b7a6525b22e88640377386175",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-07",
-      "zmena": {
-        "od": "2026-12-10",
-        "otisk": "bf202272fd37fa0ec8450bcf0a5d03f0a94db40b7a6525b22e88640377386175"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 2
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":2},\"rozdily\":[{\"id\":\"ddm-horice-hratky-s-batolatky\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":1}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1023-tanecky-pro-berusky": {
       "druh": "obsah",
@@ -1176,17 +1145,14 @@
     },
     "https://www.ddmhorice.cz/krouzky/1026-gymnastika-pro-roztleskavacky-kadetky": {
       "druh": "obsah",
-      "otiskPotvrzeny": "f6a012442cafea3fdc3ea4633c4b85c0d49701e0a95d16101b2d522f92942d0a",
+      "otiskPotvrzeny": "bc7938175f84920a409b4b5f28c0123dbd5d1c025522379dd926eabde604ba78",
       "otiskPosledni": "bc7938175f84920a409b4b5f28c0123dbd5d1c025522379dd926eabde604ba78",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "bc7938175f84920a409b4b5f28c0123dbd5d1c025522379dd926eabde604ba78"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": "https://www.ddmhorice.cz/",
       "kapacitaWeb": null,
@@ -1299,24 +1265,21 @@
     },
     "https://www.ddmhorice.cz/krouzky/1035-parkour-zacatecnici": {
       "druh": "obsah",
-      "otiskPotvrzeny": "8de4ad24535af9ca2b92c693e06b71b33bbbf57603091c648fd6b1b7857ee879",
+      "otiskPotvrzeny": "8879a3ec6de8c5b748bdf37cdebb82fb9358d57920e8082c0d247aa09377a5ed",
       "otiskPosledni": "8879a3ec6de8c5b748bdf37cdebb82fb9358d57920e8082c0d247aa09377a5ed",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "8879a3ec6de8c5b748bdf37cdebb82fb9358d57920e8082c0d247aa09377a5ed"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 3
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":3},\"rozdily\":[{\"id\":\"ddm-horice-parkour\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":1}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1036-parkour-pokrocili": {
       "druh": "obsah",
@@ -1355,17 +1318,14 @@
     },
     "https://www.ddmhorice.cz/krouzky/1048-sachy-pokrocili": {
       "druh": "obsah",
-      "otiskPotvrzeny": "930d9ffe866e5d5383aa0c2c1ee2cef59d7204207461e41927fb17174457a842",
+      "otiskPotvrzeny": "871f843417207551f77ffabd09560a33ad593d6a00737a47edad849b8c46666a",
       "otiskPosledni": "871f843417207551f77ffabd09560a33ad593d6a00737a47edad849b8c46666a",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-04",
-      "zmena": {
-        "od": "2026-12-07",
-        "otisk": "871f843417207551f77ffabd09560a33ad593d6a00737a47edad849b8c46666a"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
@@ -1375,24 +1335,21 @@
     },
     "https://www.ddmhorice.cz/krouzky/1049-3d-tisk": {
       "druh": "obsah",
-      "otiskPotvrzeny": "52611eb80ee172fbae9eec4f0d52e335fcf18a2e0ed09b1754b63d03304c832d",
+      "otiskPotvrzeny": "3084d97b45bbc003c95f1386ae20ed40c3f38a25a045735989a016a5f6403046",
       "otiskPosledni": "3084d97b45bbc003c95f1386ae20ed40c3f38a25a045735989a016a5f6403046",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "3084d97b45bbc003c95f1386ae20ed40c3f38a25a045735989a016a5f6403046"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 1
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":1},\"rozdily\":[{\"id\":\"ddm-horice-3d-tisk\",\"data\":{\"stav\":\"nahradnici\"}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1050-anglictina-pro-5-8-tridu": {
       "druh": "obsah",
@@ -1746,24 +1703,21 @@
     },
     "https://www.ddmhorice.cz/krouzky/975-hra-na-kytaru-zac": {
       "druh": "obsah",
-      "otiskPotvrzeny": "31b5c0b5eda3393cf1091322f7fe07f777c1b8e2ed355b459034cdc01dec2f59",
+      "otiskPotvrzeny": "aba08edde40e0b363bf9504866a0e917e97036b268720b9f3743fbbd91291725",
       "otiskPosledni": "aba08edde40e0b363bf9504866a0e917e97036b268720b9f3743fbbd91291725",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-07",
-      "zmena": {
-        "od": "2026-12-10",
-        "otisk": "aba08edde40e0b363bf9504866a0e917e97036b268720b9f3743fbbd91291725"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 1
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":1},\"rozdily\":[{\"id\":\"ddm-horice-hra-na-kytaru-zac\",\"data\":{\"stav\":\"nahradnici\"}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/976-hra-na-kytaru-mirne-pokrocili": {
       "druh": "obsah",
@@ -1819,23 +1773,20 @@
     },
     "https://www.ddmhorice.cz/krouzky/979-keramika-pro-dospele": {
       "druh": "obsah",
-      "otiskPotvrzeny": "1b374bdc487d8f509d91abdf060bec5d2a63b0f8c06747ab35ed71a86d4284ac",
+      "otiskPotvrzeny": "127fbe287ec17fb8bd2ee3865c1a28ade0c234a46ee6d29968887c96ffc12844",
       "otiskPosledni": "127fbe287ec17fb8bd2ee3865c1a28ade0c234a46ee6d29968887c96ffc12844",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "127fbe287ec17fb8bd2ee3865c1a28ade0c234a46ee6d29968887c96ffc12844"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "volno"
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"volno\"},\"rozdily\":[{\"id\":\"ddm-horice-keramika-pro-dospele\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":4}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/980-kuzelky-od-10-let": {
       "druh": "obsah",
@@ -1873,24 +1824,21 @@
     },
     "https://www.ddmhorice.cz/krouzky/982-zajmova-gymnastika": {
       "druh": "obsah",
-      "otiskPotvrzeny": "e01220e97ea921c71365d8759d1d5f6b2975165aa19c18c8868bdfd5ffda3d02",
+      "otiskPotvrzeny": "653efd59c49462071422b448bab8773d2a68c724e5234e71823edbdc589cbe0d",
       "otiskPosledni": "653efd59c49462071422b448bab8773d2a68c724e5234e71823edbdc589cbe0d",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-13",
-      "zmena": {
-        "od": "2026-12-16",
-        "otisk": "653efd59c49462071422b448bab8773d2a68c724e5234e71823edbdc589cbe0d"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "posledni",
         "volna_mista": 1
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":1},\"rozdily\":[{\"id\":\"ddm-horice-zajmova-gymnastika\",\"data\":{\"stav\":\"nahradnici\"}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/983-judo-pokrocili": {
       "druh": "obsah",
@@ -1911,17 +1859,14 @@
     },
     "https://www.ddmhorice.cz/krouzky/984-sachy-zacatecnici": {
       "druh": "obsah",
-      "otiskPotvrzeny": "2e761a214f7e9faa614cdee00da64b55af8b7b9aedc28c133b40fc4a754f7cb4",
+      "otiskPotvrzeny": "2bde7e7c6ff382761e23e8d80d0f40574dd40cc95c46ffab4ceb39a1baddabea",
       "otiskPosledni": "2bde7e7c6ff382761e23e8d80d0f40574dd40cc95c46ffab4ceb39a1baddabea",
       "verzePravidel": "3593173fb9a08fe3c9538c747904e20eb61e358209ba481f0c5fae3e95f06bb6",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-04",
-      "zmena": {
-        "od": "2026-12-07",
-        "otisk": "2bde7e7c6ff382761e23e8d80d0f40574dd40cc95c46ffab4ceb39a1baddabea"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
@@ -2397,17 +2342,14 @@
     },
     "https://www.junakhorice.cz": {
       "druh": "obsah",
-      "otiskPotvrzeny": "5d20001f799ad83afc578c96ab9136ee61c8f15925cdf405fa5232c6cf2cf704",
+      "otiskPotvrzeny": "cf0a7a7dff81cdf4b2c29b5783bdbc24d782d029dceae13a61b99e4bc6cf26d7",
       "otiskPosledni": "cf0a7a7dff81cdf4b2c29b5783bdbc24d782d029dceae13a61b99e4bc6cf26d7",
       "verzePravidel": "798e1fee104b349b1678455f8eb1910c84264f6db94865f9f07c98f01e6ed3ba",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-10",
-      "zmena": {
-        "od": "2026-12-13",
-        "otisk": "cf0a7a7dff81cdf4b2c29b5783bdbc24d782d029dceae13a61b99e4bc6cf26d7"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null
     },
@@ -2478,17 +2420,14 @@
     },
     "https://www.kluho.cz": {
       "druh": "obsah",
-      "otiskPotvrzeny": "cd29ffd7fa93493103c189fc732e50707a2f974da737e9a6727e8e07996e4838",
+      "otiskPotvrzeny": "9d2f9b9539037da4e6295e43cb777020d26d014b66657f97cdaeea3d405edf05",
       "otiskPosledni": "9d2f9b9539037da4e6295e43cb777020d26d014b66657f97cdaeea3d405edf05",
       "verzePravidel": "798e1fee104b349b1678455f8eb1910c84264f6db94865f9f07c98f01e6ed3ba",
       "etag": "W/\"b3e03f1ce8d1312e14b882b55ffb3edd\"",
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-07",
-      "zmena": {
-        "od": "2026-12-07",
-        "otisk": "9d2f9b9539037da4e6295e43cb777020d26d014b66657f97cdaeea3d405edf05"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null
     },
@@ -2746,17 +2685,14 @@
     },
     "https://www.sporthorice.cz/plavecke-krouzky/": {
       "druh": "obsah",
-      "otiskPotvrzeny": "3d01be0c3d9706b2f88280f83df530555e791c2ca117f8b860081756a48f9b41",
+      "otiskPotvrzeny": "25a4a905071d9f3fd846181611e90156e773b99c403b8e59c4435cb0495943b8",
       "otiskPosledni": "25a4a905071d9f3fd846181611e90156e773b99c403b8e59c4435cb0495943b8",
       "verzePravidel": "4cb926d490af2d6d4fe0210661c0e7c52acffb634f21b9b9c4874522c1cef4b1",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-16",
-      "posledniOk": "2026-12-10",
-      "zmena": {
-        "od": "2026-12-13",
-        "otisk": "25a4a905071d9f3fd846181611e90156e773b99c403b8e59c4435cb0495943b8"
-      },
+      "posledniOk": "2026-12-16",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null
     },
