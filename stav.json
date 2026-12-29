@@ -1,7 +1,7 @@
 {
   "verze": 1,
   "posledniBeh": "2026-12-28",
-  "zapatiDatum": "2026-12-16",
+  "zapatiDatum": "2026-12-29",
   "url": {
     "https://checkershappiness.cz": {
       "druh": "obsah",
@@ -249,17 +249,14 @@
     },
     "https://rckonvicka.cz/2026/10/28/listopad-v-konvicce/": {
       "druh": "obsah",
-      "otiskPotvrzeny": "89f7d3dd6b07f585b6a0bdc7052d167280c189cb8106f019cc211a7058605e86",
+      "otiskPotvrzeny": "0b61f2d5ba679badb03c33b1d852e3bc2464837c15784b4955ac7253c04ca2be",
       "otiskPosledni": "0b61f2d5ba679badb03c33b1d852e3bc2464837c15784b4955ac7253c04ca2be",
       "verzePravidel": "50690c8335f80a1d1c12cd33e133ffd4259dd5c6a7a7afa6ae91c32acd9645c8",
       "etag": null,
       "lastModified": "Sat, 26 Dec 2026 14:11:33 GMT",
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-25",
-      "zmena": {
-        "od": "2026-12-28",
-        "otisk": "0b61f2d5ba679badb03c33b1d852e3bc2464837c15784b4955ac7253c04ca2be"
-      },
+      "posledniOk": "2026-12-29",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null
     },
@@ -554,17 +551,14 @@
     },
     "https://www.ddmhorice.cz/kontakty": {
       "druh": "obsah",
-      "otiskPotvrzeny": "4865d8bdcbcfbb41c65bc7bc1af41ec3989be715c46ff8cf22565b85cf7ee48c",
+      "otiskPotvrzeny": "0073382498fe2b00b4446870ffd87990c95f46b1ac4a68398ef039bfc8b34bcc",
       "otiskPosledni": "0073382498fe2b00b4446870ffd87990c95f46b1ac4a68398ef039bfc8b34bcc",
       "verzePravidel": "6170dcdfc4a74e4ced9081451376272e51cf0b59a19583f1f5b4d0664f872a66",
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-22",
-      "zmena": {
-        "od": "2026-12-25",
-        "otisk": "0073382498fe2b00b4446870ffd87990c95f46b1ac4a68398ef039bfc8b34bcc"
-      },
+      "posledniOk": "2026-12-29",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": null,
@@ -1086,14 +1080,14 @@
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-19",
+      "posledniOk": "2026-12-29",
       "zmena": null,
       "chyba": null,
       "presmerovani": null,
       "kapacitaWeb": {
         "stav": "nahradnici"
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"nahradnici\"},\"rozdily\":[{\"id\":\"ddm-horice-materske-centrum-pohybove-aktivity-pro-deti-a-maminky\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":1}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1020-hratky-s-batolatky": {
       "druh": "obsah",
@@ -1121,7 +1115,7 @@
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-16",
+      "posledniOk": "2026-12-29",
       "zmena": null,
       "chyba": null,
       "presmerovani": null,
@@ -1129,7 +1123,7 @@
         "stav": "posledni",
         "volna_mista": 3
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":3},\"rozdily\":[{\"id\":\"ddm-horice-tanecky-pro-berusky\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":2}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/1024-cviceni-s-ditou-pilates-tabata-kondicka": {
       "druh": "obsah",
@@ -1751,7 +1745,7 @@
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-25",
+      "posledniOk": "2026-12-29",
       "zmena": null,
       "chyba": null,
       "presmerovani": null,
@@ -1759,7 +1753,7 @@
         "stav": "posledni",
         "volna_mista": 1
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":1},\"rozdily\":[{\"id\":\"ddm-horice-zdravotni-cviceni\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":3}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/979-keramika-pro-dospele": {
       "druh": "obsah",
@@ -1820,7 +1814,7 @@
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-16",
+      "posledniOk": "2026-12-29",
       "zmena": null,
       "chyba": null,
       "presmerovani": null,
@@ -1828,7 +1822,7 @@
         "stav": "posledni",
         "volna_mista": 2
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":2},\"rozdily\":[{\"id\":\"ddm-horice-zajmova-gymnastika\",\"data\":{\"stav\":\"posledni\",\"volna_mista\":1}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/983-judo-pokrocili": {
       "druh": "obsah",
@@ -1855,7 +1849,7 @@
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-19",
+      "posledniOk": "2026-12-29",
       "zmena": null,
       "chyba": null,
       "presmerovani": null,
@@ -1863,7 +1857,7 @@
         "stav": "posledni",
         "volna_mista": 4
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":4},\"rozdily\":[{\"id\":\"ddm-horice-sachy-zacatecnici\",\"data\":{\"stav\":\"volno\"}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/985-scrapbooking-pro-dospele": {
       "druh": "obsah",
@@ -2029,7 +2023,7 @@
       "etag": null,
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-16",
+      "posledniOk": "2026-12-29",
       "zmena": null,
       "chyba": null,
       "presmerovani": null,
@@ -2037,7 +2031,7 @@
         "stav": "posledni",
         "volna_mista": 1
       },
-      "kapacitaNeshoda": "{\"web\":{\"stav\":\"posledni\",\"volna_mista\":1},\"rozdily\":[{\"id\":\"ddm-horice-pole-dance-zacatecnici\",\"data\":{\"stav\":\"nahradnici\"}}]}"
+      "kapacitaNeshoda": null
     },
     "https://www.ddmhorice.cz/krouzky/995-dancemix": {
       "druh": "obsah",
@@ -2204,17 +2198,14 @@
     },
     "https://www.hohohorice.cz/lezecka-stena-horice": {
       "druh": "obsah",
-      "otiskPotvrzeny": "95183f8172135dd8346280602de8f0f87a791ba3ff7d9340ba7101a83dec0ea0",
+      "otiskPotvrzeny": "72a2d366725ac8ae34ce9e44ea97b6fc1ea685c01975b7113a9c1331e5a0a51f",
       "otiskPosledni": "72a2d366725ac8ae34ce9e44ea97b6fc1ea685c01975b7113a9c1331e5a0a51f",
       "verzePravidel": "50690c8335f80a1d1c12cd33e133ffd4259dd5c6a7a7afa6ae91c32acd9645c8",
       "etag": "W/\"0b2176d4535761f774da1600d692e769\"",
       "lastModified": null,
       "posledniKontrola": "2026-12-28",
-      "posledniOk": "2026-12-22",
-      "zmena": {
-        "od": "2026-12-25",
-        "otisk": "72a2d366725ac8ae34ce9e44ea97b6fc1ea685c01975b7113a9c1331e5a0a51f"
-      },
+      "posledniOk": "2026-12-29",
+      "zmena": null,
       "chyba": null,
       "presmerovani": null
     },
