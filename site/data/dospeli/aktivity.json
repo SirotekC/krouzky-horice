@@ -616,14 +616,14 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/978-zdravotni-cviceni",
-      "poznamka": "Obsazenost podle webu DDM k 30. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 29. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 3
+        "volna_mista": 1
       }
     },
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/978-zdravotni-cviceni",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-29"
   },
   {
     "id": "ddm-horice-keramika-pro-dospele",
@@ -906,13 +906,14 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/994-pole-dance-zacatecnici",
-      "poznamka": "Obsazenost podle webu DDM k 30. 10. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 29. 12. 2026.",
       "kapacita": {
-        "stav": "nahradnici"
+        "stav": "posledni",
+        "volna_mista": 1
       }
     },
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/994-pole-dance-zacatecnici",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-29"
   },
   {
     "id": "ddm-horice-pole-dance-pokrocili",
@@ -1940,7 +1941,7 @@
       "poznamka": "Pro veřejnost je stěna otevřená ve čtvrtek 18:00–20:00 a v neděli 17:00–20:00 (dospělý 100 Kč)."
     },
     "zdroj_url": "https://www.hohohorice.cz/lezecka-stena-horice",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-29"
   },
   {
     "id": "knihovna-horice-vu3v",
@@ -2093,7 +2094,7 @@
       "poznamka": null
     },
     "zdroj_url": "https://www.hohohorice.cz/lezecka-stena-horice",
-    "overeno": "2026-10-30"
+    "overeno": "2026-12-29"
   },
   {
     "id": "seniorklub-horice-setkavani",

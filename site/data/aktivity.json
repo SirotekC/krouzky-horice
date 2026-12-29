@@ -927,15 +927,14 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1019-materske-centrum-pohybove-aktivity-pro-deti-a-maminky",
-      "poznamka": "Obsazenost podle webu DDM k 13. 11. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 29. 12. 2026.",
       "kapacita": {
-        "stav": "posledni",
-        "volna_mista": 1
+        "stav": "nahradnici"
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1019-materske-centrum-pohybove-aktivity-pro-deti-a-maminky",
-    "overeno": "2026-11-13"
+    "overeno": "2026-12-29"
   },
   {
     "id": "ddm-horice-hratky-s-batolatky",
@@ -1042,15 +1041,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/1023-tanecky-pro-berusky",
-      "poznamka": "Obsazenost podle webu DDM k 7. 12. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 29. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 2
+        "volna_mista": 3
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/1023-tanecky-pro-berusky",
-    "overeno": "2026-12-07"
+    "overeno": "2026-12-29"
   },
   {
     "id": "ddm-horice-keramika-kreativni-tvoreni",
@@ -2898,15 +2897,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/982-zajmova-gymnastika",
-      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 29. 12. 2026.",
       "kapacita": {
         "stav": "posledni",
-        "volna_mista": 1
+        "volna_mista": 2
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/982-zajmova-gymnastika",
-    "overeno": "2026-12-16"
+    "overeno": "2026-12-29"
   },
   {
     "id": "ddm-horice-judo-pokrocili",
@@ -3023,14 +3022,15 @@
       "do": null,
       "prubezne": false,
       "odkaz": "https://www.ddmhorice.cz/krouzky/984-sachy-zacatecnici",
-      "poznamka": "Obsazenost podle webu DDM k 16. 12. 2026.",
+      "poznamka": "Obsazenost podle webu DDM k 29. 12. 2026.",
       "kapacita": {
-        "stav": "volno"
+        "stav": "posledni",
+        "volna_mista": 4
       }
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://www.ddmhorice.cz/krouzky/984-sachy-zacatecnici",
-    "overeno": "2026-12-16",
+    "overeno": "2026-12-29",
     "i_pro_dospele": true
   },
   {
@@ -5847,7 +5847,7 @@
     },
     "skolni_rok": "2026/2027",
     "zdroj_url": "https://rckonvicka.cz/2026/10/28/listopad-v-konvicce/",
-    "overeno": "2026-11-02"
+    "overeno": "2026-12-29"
   },
   {
     "id": "rc-konvicka-noticky-z-konvicky",

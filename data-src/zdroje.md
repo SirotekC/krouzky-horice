@@ -189,3 +189,10 @@ _(doplní se v úkolu 8)_
 - **Plavecké kroužky:** údaje o kroužcích (věk, časy, pololetí, cena, přihlášky od 4. 1. 2027) beze změny. Stránka uvádí jarní prázdniny okresu Jičín 8.–14. 2. 2027, kdy lekce odpadají.
 - **Junák, KLUHO, Magic English:** změnily se jen aktuality, kalendář akcí a texty o organizaci, údaje o kroužcích platí. Ceník Magic English 2026/2027 beze změny.
 - **Monitoring:** změny obsazenosti DDM se v issue hlásily navíc jako „změna zdroje“. Řádek „Volná místa“ se z otisku neodstraňoval, protože buňky tabulky jsou ve zdrojovém HTML na samostatných řádcích. Opraveno v `scripts/monitor/cisteni.mjs` (verze čištění 2). První běh po opravě všechny otisky tiše přepočítá.
+
+## Poznámky ze sběru (2026-12-29) – kontrola zdrojů (#22–#25)
+
+- **DDM:** obsazenost u 6 kroužků podle webu k 29. 12. 2026 (Mateřské centrum, Tanečky pro berušky, Zájmová gymnastika, Šachy začátečníci, Zdravotní cvičení, Pole dance začátečníci). Na stránce kontaktů se adresa ani obecný e-mail nezměnily.
+- **RC Konvička:** stránka „Listopad v Konvičce“ se změnila jen tím, že přibyl odkaz na nový článek „Prosinec v Konvičce“ (26. 12. 2026). V něm je jen vánoční přání bez programu a nemá štítek „program“. Údaje podle listopadového plakátu platí dál.
+- **Horolezci (lezecká stěna):** běžná otevírací doba (st, čt, ne) a ceny beze změny. Přibyla jen tabulka svátečních výjimek (20. 12., 26. 12. 2026 a 3. 1. 2027), na kterou data odkazují obecně. Členské příspěvky na stránce „Přidejte se k nám“ beze změny.
+- **Nefunkční odkazy:** magicenglish.cz (pobočky, rychlá objednávka) měl chybu sítě 19. 12. a 28. 12., obhorice.cz 19. 12. V mezilehlých bězích se načetly a z běžného připojení fungují, pobočka v Hořicích je na webu dál. Nepřidáno do `nekontrolovat`.
